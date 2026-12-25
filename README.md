@@ -1,5 +1,5 @@
 # Dijital_Depo
 Programlama Temelleri Dersi Dijital Deposu
-İÇİNDEKİLER:
+##İÇİNDEKİLER:
 * Dosya
 * Dosya
