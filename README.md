@@ -2,5 +2,5 @@
 Programlama Temelleri Dersi Dijital Deposu
 
 ## İÇİNDEKİLER:
-* Dosya
+* Sayı Tahmin Oyunu
 * Dosya
